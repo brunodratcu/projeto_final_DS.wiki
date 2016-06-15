@@ -1,1 +1,1 @@
-OBS: manual do usuario esta com documento do Word
+OBS: manual do usuario esta como documento do Word
